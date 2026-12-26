@@ -11,7 +11,7 @@ $hostname = gethostname();
 </head>
 <body>
   <h1>Mon application PHP conteneurisée avec Apache</h1>
-  <p>Première livraison de l'application.</p>
+  <p>Nouveauté : page d'accueil mise à jour en version 1.1.0.</p>
   <p>Version applicative : <strong><?= htmlspecialchars($version) ?></strong></p>
   <p>Conteneur : <code><?= htmlspecialchars($hostname) ?></code></p>
   <p>Date du serveur : <?= date("Y-m-d H:i:s") ?></p>
